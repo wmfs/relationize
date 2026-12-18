@@ -1,3 +1,17 @@
+## [1.42.0](https://github.com/wmfs/relationize/compare/v1.41.0...v1.42.0) (2026-12-18)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#424](https://github.com/wmfs/relationize/issues/424)) ([3df8d52](https://github.com/wmfs/relationize/commit/3df8d523e03c26ab65a5e38af0d16ed2bb498caf))
+* **deps-dev:** update dependency semantic-release to v26 ([#425](https://github.com/wmfs/relationize/issues/425)) ([857214b](https://github.com/wmfs/relationize/commit/857214be8a0165f799ba468249d9559d2de19bfa))
+* **deps-dev:** update devdependencies (non-major) ([#426](https://github.com/wmfs/relationize/issues/426)) ([80bf6ec](https://github.com/wmfs/relationize/commit/80bf6ec8dd7db43cfbd42d528dafc4d015b127da))
+* **deps:** update dependency glob to v14.0.9 ([#423](https://github.com/wmfs/relationize/issues/423)) ([f65875d](https://github.com/wmfs/relationize/commit/f65875d21ea2535784e7047d6a8e44bd26b6b13c))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([59c273e](https://github.com/wmfs/relationize/commit/59c273e76da72a989fb0172d4a079cf09045c169))
+* use wmfs/tymly-ci@1 [sc-34622] ([#422](https://github.com/wmfs/relationize/issues/422)) ([7d911af](https://github.com/wmfs/relationize/commit/7d911afc1555a9d10c5ec9bc06a830fc2c0d5d25))
+
 ## [1.41.0](https://github.com/wmfs/relationize/compare/v1.40.0...v1.41.0) (2026-11-18)
 
 ### Build system dependencies :hammer:
